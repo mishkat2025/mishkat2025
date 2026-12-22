@@ -1,122 +1,39 @@
-<div align="center">
+# Abu Zafar Mohammad Saleh Billah Mishkat
 
-<!-- Animated SVGs in assets/ are built by assets/make_svgs.py; edit the text there and re-run it. -->
+Full-stack developer working on web products and applied AI. I'm a final-year Computer Science student at East West University in Dhaka, majoring in Data Science and AI.
 
-<!-- <picture> stops GitHub from turning the image into a link; the Portfolio button below is the link. -->
-<picture>
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: Abu Zafar Mohammad Saleh Billah Mishkat, full-stack developer and final-year CSE student (Data Science & AI) at East West University, Dhaka. Projects: a live student management system, the EWU Bulletin RAG Assistant and CS² for Everyone. Open to freelance projects and full-time roles." />
-</picture>
+I'm open to full-time roles and freelance projects.
 
-<img src="assets/room.svg" width="100%" alt="A cozy night-time room where a neon robot cat sleeps in its charging basket, wakes up, chases a laser dot across the rug and goes back to bed. The walls show a neon sign for mishkat2025.github.io, a B.Sc. in CSE from East West University (class of 2027), sticky notes for each project and a map pinned on Dhaka; the bookshelf spines list the skills." />
+[Portfolio](https://mishkat2025.github.io) &nbsp;&nbsp; [Résumé](https://mishkat2025.github.io/resume.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/saleh-billah/) &nbsp;&nbsp; [Email](mailto:sbmishkat10@gmail.com)
 
-<p>
-  <a href="https://mishkat2025.github.io"><img height="34" src="https://img.shields.io/badge/Portfolio-mishkat2025.github.io-00ff88?style=for-the-badge&logo=googlechrome&logoColor=00ff88&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/saleh-billah/"><img height="34" src="https://img.shields.io/badge/LinkedIn-saleh--billah-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="mailto:sbmishkat10@gmail.com"><img height="34" src="https://img.shields.io/badge/Email-sbmishkat10%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" /></a>
-  <a href="https://mishkat2025.github.io/resume.pdf"><img height="34" src="https://img.shields.io/badge/Résumé-PDF-161b22?style=for-the-badge&logo=readdotcv&logoColor=00ff88&labelColor=0d1117" alt="Résumé" /></a>
-</p>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🧑‍💻 About me
-
-🎓 Final-year Computer Science & Engineering student at **East West University, Dhaka** — majoring in Data Science & Artificial Intelligence (graduating 2027)
-
-🚀 Designed, built and deployed a **production student management system** end to end — React, Node.js, Express, MongoDB, PM2 and Nginx
-
-🤖 Building **retrieval-augmented generation (RAG)** apps with hybrid search and locally hosted LLMs
-
-📍 Based in Dhaka, Bangladesh
-
-💼 Open to **freelance projects** and **full-time roles** in software development, ML and AI
-
-## 🛠️ Tech stack
-
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java,react,nodejs,express,mongodb,postgres,pytorch,git,github,docker,linux,nginx&perline=8" alt="Tech stack" />
-
-| Area | Tools |
-| :---: | :---: |
-| **Languages** | Python · C/C++ · JavaScript · TypeScript · SQL · Java |
-| **AI & Data** | Machine Learning · PyTorch · Pandas · Transformers · LLMs · RAG · ChromaDB |
-| **Web & Backend** | React · Node.js · Express · REST APIs · MongoDB · PostgreSQL |
-| **Tools & Deployment** | Git · GitHub · Docker · Linux · Nginx · PM2 · Coolify |
-
-## 🌟 Featured work
+## Selected work
 
 <table>
   <tr>
-    <td width="33%" valign="top" align="center">
-      <h4>🍳 <a href="https://CookedByAdor.com">Cooked by Ador</a></h4>
-      <sub><b>Freelance · 2026 – present</b></sub>
-      <p>A full-stack student management system for a coaching business, taken from requirements to production launch.</p>
-      <div align="left">
-        <ul>
-          <li>Role-based access for teachers, TAs and students</li>
-          <li>Courses, attendance, assignments, grades and progress tracking</li>
-          <li>Auth, file uploads, payments and downloadable grade reports</li>
-          <li>Self-managed deployment with PM2 + Nginx</li>
-        </ul>
-      </div>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
-      </p>
-      <a href="https://CookedByAdor.com"><b>Live site&nbsp;→</b></a>
+    <td width="50%" valign="top">
+      <a href="https://cookedbyador.com/demo"><img src="assets/student-portal.png" alt="Attendance page of the student portal" /></a>
+      <h3><a href="https://cookedbyador.com">Cooked by Ador student portal</a></h3>
+      <p>The system a coaching business runs on: attendance, assignments, grades, payments and reports, with separate access for teachers, assistants and students. I built it, launched it and maintain it.</p>
+      <p>React, Node.js, Express, MongoDB, Nginx</p>
     </td>
-    <td width="33%" valign="top" align="center">
-      <h4>📚 <a href="https://github.com/mishkat2025/rag-project-bluebook">EWU Bulletin RAG Assistant</a></h4>
-      <sub><b>Personal project · 2026</b></sub>
-      <p>A question-answering system for programs and policies in the East West University bulletin.</p>
-      <div align="left">
-        <ul>
-          <li>Hybrid retrieval: ChromaDB semantic search + BM25 keyword search</li>
-          <li>Answers generated by a locally hosted Gemma model via LM Studio</li>
-          <li>Responses grounded in the retrieved bulletin text</li>
-        </ul>
-      </div>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/ChromaDB-FF6F00" alt="ChromaDB" />
-        <img src="https://img.shields.io/badge/Gemma-4285F4?logo=google&logoColor=white" alt="Gemma" />
-        <img src="https://img.shields.io/badge/LM_Studio-6E56CF" alt="LM Studio" />
-      </p>
-      <a href="https://github.com/mishkat2025/rag-project-bluebook"><b>Source&nbsp;→</b></a>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h4>🧮 <a href="https://cs2-everyone.sbmishkat10.workers.dev">CS² for Everyone</a></h4>
-      <sub><b>Personal project · 2026</b></sub>
-      <p>An interactive site that animates 28 computer science concepts one step at a time.</p>
-      <div align="left">
-        <ul>
-          <li>Classical ciphers, RSA, Diffie-Hellman and SHA-256, plus the attacks that break them</li>
-          <li>Sorting, searching, data structures and BFS/DFS graph search</li>
-          <li>Code panel in Python, Java, C++ or C highlights every step</li>
-        </ul>
-      </div>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      </p>
-      <a href="https://cs2-everyone.sbmishkat10.workers.dev"><b>Live site&nbsp;→</b></a> · <a href="https://github.com/mishkat2025/cs2_everyone"><b>Source&nbsp;→</b></a>
+    <td width="50%" valign="top">
+      <a href="https://cs2-everyone.sbmishkat10.workers.dev"><img src="assets/cs2-for-everyone.png" alt="CS² for Everyone home page with a quick sort running" /></a>
+      <h3><a href="https://github.com/mishkat2025/cs2_everyone">CS² for Everyone</a></h3>
+      <p>149 interactive simulations of cryptography, security, data structures and algorithms, each played one step at a time beside real code.</p>
+      <p>React, TypeScript, Vite, Tailwind CSS</p>
     </td>
   </tr>
 </table>
 
-## 📊 GitHub stats
+### [EWU Bulletin assistant](https://github.com/mishkat2025/rag-project-bluebook)
 
-<p>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mishkat2025&theme=transparent" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mishkat2025&theme=transparent" alt="Most used languages" />
-</p>
+A chatbot that answers questions from the university's 524-page bulletin and cites its pages, using a language model that runs locally. On 84 questions worded the way students ask them, it answered 40 of the 43 answerable ones correctly and invented no facts for the 41 it couldn't answer.
 
-<img src="https://streak-stats.demolab.com?user=mishkat2025&hide_border=true&theme=transparent&ring=00c46a&fire=00c46a&currStreakLabel=00c46a" alt="GitHub streak" />
+Python, ChromaDB, BM25, Gemma, Docker
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## Skills
 
-**Let's build something together** — reach me at [sbmishkat10@gmail.com](mailto:sbmishkat10@gmail.com)
-
-</div>
+- **Languages**: Python, C/C++, JavaScript, TypeScript, SQL, Java
+- **Web and backend**: React, Node.js, Express, REST APIs, MongoDB, PostgreSQL
+- **AI and data**: Machine learning, PyTorch, Pandas, Transformers, RAG, ChromaDB
+- **Deployment**: Git, Docker, Linux, Nginx, PM2, Coolify
