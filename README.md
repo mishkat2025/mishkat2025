@@ -1,6 +1,6 @@
 # Abu Zafar Mohammad Saleh Billah Mishkat
 
-Full-stack developer working on web products and applied AI. I'm a final-year Computer Science student at East West University in Dhaka, majoring in Data Science and AI.
+Full-stack developer working on web products and applied AI. I'm a final-year Computer Science student at East West University in Dhaka, majoring in Intelligent Systems and Data Science.
 
 I'm open to full-time roles and freelance projects.
 
